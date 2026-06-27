@@ -1,0 +1,4 @@
+trade_id,portfolio,isin,security_name,quantity,price,trade_date,settlement_date,currency,counterparty
+1001,Alpha,US0000000001,US Treasury,100,25.30,2026-06-24,2026-06-28,USD,Goldman Sachs
+1002,Alpha,US0000000002,Apple Inc,200,16.10,2026-06-24,2026-06-28,USD,Morgan Stanley
+1003,Beta,US0000000003,Microsoft Corp,50,30.00,2026-06-24,2026-06-28,USD,JP Morgan
